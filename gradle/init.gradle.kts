@@ -15,7 +15,7 @@
  */
 
 initscript {
-    val spotlessVersion = "8.10.4"
+    val spotlessVersion = "8.12.0"
 
     repositories {
         mavenCentral()
@@ -41,7 +41,7 @@ rootProject {
                     ),
                 ).customRuleSets(
                     listOf(
-                        "io.nlopez.compose.rules:ktlint:0.6.8",
+                        "io.nlopez.compose.rules:ktlint:0.6.10",
                     ),
                 )
                 licenseHeaderFile(rootProject.file("spotless/copyright.kt"))
